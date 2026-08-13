@@ -172,7 +172,7 @@ export function Modal({
 export function ToastHost() {
   const toasts = useSyncExternalStore(subscribeToasts, getToasts, getToasts);
   return (
-    <div className="fixed right-4 bottom-4 z-[400] flex flex-col gap-2">
+    <div className="fixed right-4 bottom-4 z-[800] flex flex-col gap-2">
       {toasts.map((t) => (
         <div
           key={t.id}
@@ -198,7 +198,7 @@ export function AskHost() {
   const close = (result: string | boolean | null) => resolveAsk(item.id, result);
 
   return (
-    <div className="fixed inset-x-0 bottom-0 top-[var(--pi-plugin-titlebar-height,46px)] z-[300] bg-black/60 flex items-start justify-center p-10">
+    <div className="fixed inset-x-0 bottom-0 top-[var(--pi-plugin-titlebar-height,46px)] z-[700] bg-black/60 flex items-start justify-center p-10">
       <div className="bg-surface-bg2 border border-line-strong shadow-[0_4px_24px_rgba(0,0,0,0.55)] w-full max-w-[420px]">
         <div className="flex items-center justify-between h-11 px-4 border-b border-line text-sm font-bold">
           <span>{item.title}</span>
