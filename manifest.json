@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "local.super-domain-man",
+  "name": "超级域名侠",
+  "version": "0.2.0",
+  "description": "本地优先的多平台域名解析记录管理与 SSL 证书监控/申请工具：支持阿里云 / 腾讯云 / Cloudflare / AWS Route53 / 火山引擎 / 华为云，凭据本地加密存储",
+  "author": "Tioit-Wang",
+  "main": "main.js",
+  "ui": {
+    "panel": "renderer/index.html",
+    "title": "超级域名侠",
+    "width": 1100,
+    "height": 760
+  },
+  "contributes": {
+    "commands": [
+      {
+        "id": "super-domain-man.open",
+        "title": "超级域名侠：打开面板",
+        "keywords": ["域名", "DNS", "SSL", "解析", "证书", "超级域名侠", "域名侠", "证书监控", "ACME"]
+      }
+    ]
+  },
+  "permissions": [
+    "ui.panel",
+    "net.fetch",
+    "clipboard.read",
+    "clipboard.write",
+    "shell.openExternal",
+    "notify"
+  ],
+  "engines": {
+    "piDesktop": ">=0.1.0"
+  },
+  "activationEvents": [
+    "onCommand:super-domain-man.open"
+  ]
+}
